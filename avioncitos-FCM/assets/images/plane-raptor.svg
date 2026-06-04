@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Raptor airplane">
+  <path d="M6 32 L62 6 L88 18 L70 32 L88 46 L62 58 Z" fill="#1b75d0" stroke="#17324f" stroke-width="2"/>
+  <path d="M28 30 L70 16 L56 32 L70 48 L28 34 Z" fill="#ffd447"/>
+  <path d="M55 19 C64 18 72 23 74 31 C65 31 59 28 55 19 Z" fill="#b9f2ff" stroke="#17324f" stroke-width="2"/>
+  <path d="M7 32 L25 22 L22 32 L25 42 Z" fill="#123b78"/>
+  <circle cx="76" cy="32" r="4" fill="#ff7a2f"/>
+</svg>

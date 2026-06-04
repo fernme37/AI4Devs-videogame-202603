@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Falcon airplane">
+  <path d="M8 32 L70 9 C84 4 92 13 79 23 L92 32 L79 41 C92 51 84 60 70 55 Z" fill="#edf3f8" stroke="#27394d" stroke-width="2"/>
+  <path d="M33 30 L69 18 L58 32 L69 46 L33 34 Z" fill="#d9363e"/>
+  <path d="M57 20 C66 19 73 23 76 30 C67 31 61 28 57 20 Z" fill="#73d7ff" stroke="#24475d" stroke-width="2"/>
+  <path d="M8 32 L23 23 L23 41 Z" fill="#ff4d3d"/>
+  <circle cx="78" cy="32" r="4" fill="#ffc857"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="Phantom airplane">
+  <path d="M8 32 L66 8 C80 3 89 11 79 24 L93 32 L79 40 C89 53 80 61 66 56 Z" fill="#343b48" stroke="#111827" stroke-width="2"/>
+  <path d="M28 28 L68 17 L58 32 L68 45 L28 36 Z" fill="#33c6a6"/>
+  <path d="M56 20 C66 18 74 23 76 31 C67 31 61 28 56 20 Z" fill="#d7fff7" stroke="#111827" stroke-width="2"/>
+  <path d="M8 32 L24 23 L24 41 Z" fill="#6f7a8a"/>
+  <circle cx="78" cy="32" r="4" fill="#b9ff66"/>
+</svg>

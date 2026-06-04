@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Airfield sky background">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1678db"/>
+      <stop offset="0.55" stop-color="#5ec8ff"/>
+      <stop offset="1" stop-color="#d6f4ff"/>
+    </linearGradient>
+    <linearGradient id="runway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5e6472"/>
+      <stop offset="1" stop-color="#242a34"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <path d="M0 342 C140 302 240 328 370 300 C510 270 610 302 760 276 C850 260 910 276 960 264 L960 540 L0 540 Z" fill="#75b653"/>
+  <path d="M0 365 C160 330 272 352 420 326 C580 298 684 330 828 306 C902 294 936 304 960 298 L960 540 L0 540 Z" fill="#3c8b45"/>
+  <path d="M390 326 L568 326 L740 540 L206 540 Z" fill="url(#runway)"/>
+  <path d="M476 340 L492 340 L504 540 L456 540 Z" fill="#f7f7f7" opacity="0.9"/>
+  <g fill="#fff" opacity="0.88">
+    <ellipse cx="126" cy="104" rx="62" ry="24"/>
+    <ellipse cx="178" cy="100" rx="40" ry="18"/>
+    <ellipse cx="90" cy="96" rx="36" ry="16"/>
+    <ellipse cx="742" cy="130" rx="70" ry="25"/>
+    <ellipse cx="798" cy="122" rx="42" ry="18"/>
+    <ellipse cx="682" cy="126" rx="42" ry="18"/>
+    <ellipse cx="424" cy="82" rx="48" ry="18"/>
+    <ellipse cx="466" cy="78" rx="28" ry="13"/>
+  </g>
+  <g opacity="0.9">
+    <rect x="76" y="286" width="52" height="74" fill="#d9e0e8"/>
+    <rect x="88" y="250" width="28" height="36" fill="#aec4d7"/>
+    <rect x="70" y="360" width="128" height="28" fill="#6d7784"/>
+    <rect x="750" y="332" width="140" height="44" fill="#4f6f5c"/>
+    <path d="M750 332 Q820 280 890 332 Z" fill="#77946e"/>
+  </g>
+  <path d="M64 74 C250 144 516 136 812 62" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.28" fill="none"/>
+  <path d="M154 170 C360 224 616 212 910 124" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.22" fill="none"/>
+</svg>
